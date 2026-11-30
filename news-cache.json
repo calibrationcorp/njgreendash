@@ -1,20 +1,62 @@
 {
-  "updatedAt": "2026-11-30T08:26:45.608Z",
+  "updatedAt": "2026-11-30T22:33:53.280Z",
   "topics": {
     "cannabis": {
-      "updatedAt": "2026-11-30T08:26:45.608Z",
+      "updatedAt": "2026-11-30T22:33:53.280Z",
       "articles": [
         {
-          "title": "Tightening GRAS Pathway Remains A Federal Question After New York State Legislation Vetoed - HBW Insight",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNakt6Slh3V25zLWs3ZDRBUGZzUFVCblpBRzZaYmRRS0pzUzJWQzBaRkpnY3l6UHpySTkya2dxZkJYdUFHMzNaMjlfLXdUR3NMYXIwY0pKMFAwWmlMU0FsQUJIVFdWV1NYT2RmZURvUXVXOW9sYTNxU25DOFpUcUFnSDl4UWgtWm44ZVdTMWhXNG5iRnJuT2hLaXMtOTVYRlVNeTlQZEFfb2UxdnJUeVBXRFVFMHhIeU9xcXBNd3ZWZ183M0hqbnZ0SE1OdFpOUENURDVFZW9wcXJ4Y1VCd0xsbUxreEJ0MkxjVGFWdmV2cHNZOUowS29FWE1MRDVWTGZQZnM3OG1lUWVqTnU2LTJDQkNXd1JsYUh1aHhpeThnWDdsMkRQc0tzMnBTVQ?oc=5",
-          "source": "HBW Insight",
-          "published": "Mon, 30 Nov 2026 07:57:11 GMT"
+          "title": "Iowa Finalizes Medical Marijuana Rules Allowing Out-of-State Patients and Restoring Reduced Fees for Veterans - The Marijuana Herald",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3pvTngtWGVzYUpZamgwU0JOX3c3ZExrWUFETkR4M3kxM0EyUWV3NVR5QkptdUp2M2dMaU1tdmd6dXF1MW5XVk9CeVpjYlhjMWdHTGtGUHp3WkFreEd4eFA1UEs3ZWx6bFZqMXo2VHVwMmFYRDE5aktjZEw4QjRDa3VvTXluVHpZcG5FaXN5ajMxZ1ZPZ2lETGZINlJsY3llakpoajdya0J6SDVSdjBHWlRpTlV1UnRwZGpMdVhvbW1UblhEV0FiVUZEaWJiSkRMOVdtU1BJZW9qWDVBT1hoQWlUVQ?oc=5",
+          "source": "The Marijuana Herald",
+          "published": "Mon, 30 Nov 2026 19:18:28 GMT"
+        },
+        {
+          "title": "DEA’s Schedule III Medical Cannabis Rules on Pause, Supply Chains Remain Intact - Cannabis Business Times",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT1FsV0lWd3JWTUh0cF84MjRxamhZR2l5MTMzWTVvajFfRjNQVUxRWVBCdGx5T0xFUVdlODBCMVhsSDRpYjgtMlJKQkJXTE9pcmZ1VXBhQldiWE5MYy1qMTFhcHkyUzI3NXp3WUZaNkRHSzNfdnNRZlFBMGtEY0kzOVhmcWhvdDNqZUFSX0dTTndjMmpHY2RJOFpXVHRmQWR1ZkVzSlhEbVNQX2NqQVg0aDk2b0ZhenZXZWRkczFtZWxFcnpsX0g1UXJGRmFQVEh0NHoyQlNScXhzTFBsWXNNdDJsQm83UQ?oc=5",
+          "source": "Cannabis Business Times",
+          "published": "Mon, 30 Nov 2026 18:51:06 GMT"
+        },
+        {
+          "title": "Federal hemp fight could reshape South Carolina industry, consumer access - WJBF",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQk1mdVZnYy1jZ2ZZWUJMOG9tdk9lR0did09QYU5YZzQ1R2ZhUWNZa3hvRGVYaHNfcWswV1lvU3NwTWxVaEQ0eFhYRTY1VEJScDlLRWZpUGcxWUppbHduM0pFM05YSHR4Rnh4cTg0MEtveUZkcmc3S25TUlAwOUhfWWQ1SG5sYnU5cTBQVEZ5UXM2b1Z4V0l1eEFkTlpsTld0cG1BM1Jn0gGmAUFVX3lxTE1CTWZ1VmdjLWNnZllZQkw4b212T2VHR2J3T1BhTlhnNDVHZmFRY1lreG9EZVhoc19xazBXWW9Tc3BNbFVoRDR4WFhFNjVUQlJwOUtFZmlQZzFZSmlsd24zSkUzTlhIdHhGeHhxODQwS295RmRyZzdLblNSUDA5SF9ZZDVIbmxidTlxMFBURnlRczZvVnhXSXV4QWROWmxOV3RwbUEzUmc?oc=5",
+          "source": "WJBF",
+          "published": "Mon, 30 Nov 2026 15:48:16 GMT"
+        },
+        {
+          "title": "Indiana Senator Previews Bill To Legalize Medical Marijuana In 2027 - Marijuana Moment",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2dwRW5iSUpwZG84bjc0ZlU0QkZ2aFVxSzg1aTlDaGU1Y01VaVh0dlMwY05xeG5nVU1ldjB3QlA0Nm4wVE5qQjRrbW9nUHFsTjkxTWE2Tno5RjBXdHNQYU4zTE45YjVnVzVoeW5uLW41VW5zTkg5MkhGdm5qeDQ3NnRHN2NxNGxrVFd1VFYtUmdPbkRsNXBWMHZzU0t1aF9qMEE?oc=5",
+          "source": "Marijuana Moment",
+          "published": "Mon, 30 Nov 2026 14:08:26 GMT"
+        },
+        {
+          "title": "Maryland Opens Public Comment on Rules Allowing Marijuana Sniff Jars, Expanding Microdispensary Operations - NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTFdMSlNfa0pFc3QxS1Z0NmR4b2xnQWNNZU9yRngzQXJFcmxzdzJlUGlhYVZzX1VheDFOQVFEZWdHeWs5aGtPREpaZVlZYXkwM2cwb1libmRGXzR2Q0p1V1FIUVc3d2dxREJiSW1OZmEtTVcwZXY5QUhRRFlQRlFyd1l5c1VzQWwzSTNaOE0zYV9RWE5kUTFPd1I2N25kQzZSSWktX0pFbHFDVWlwVEx4ZDBQeUFXWGtld2Z3cjQzTlVreUZ6VkNRT0VHZ0lDVmxueHFHQ1NVV3Fza19MbjlGMVFmN2lRVk1TZ3A5b0RMd1hkNS15dk1nQlFSMGFncU5pWnp3cw?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "Mon, 30 Nov 2026 13:42:17 GMT"
+        },
+        {
+          "title": "Wisconsin Democrats Weigh Options For Marijuana And Hemp Legislation In Caucus Meeting - Marijuana Moment",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVg3TVVLMEpPMVR6OUZDSHo0RlNidFBkSHRyZ3RnVUtzeVFHOGh4OXhXSVlHSHV2LXJtbE85clJpYVVjOEtud3hfekRmcXhQUVBudVhCbzViaTlQdk9TSFZxaFNiXzVIYkhoY0EwV2ZOUkNoOU1TUFhiOWFZRVZmU1pQTGNJTG1EX0VFdEZ4S1RjSE82NDZuUzIyV18xUnNYTnNfalVJVWRqVW5JVlM1TlduXzEyLU1OTm9B?oc=5",
+          "source": "Marijuana Moment",
+          "published": "Mon, 30 Nov 2026 13:23:26 GMT"
+        },
+        {
+          "title": "Italy: The 2027 budget calls for the legalization of cannabis, accompanied by a 37% tax - Newsweed",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MVXBQUE1ndUkydngtdjhwaFRlLWswZk1ZdE9pYWNWWGhfSkxwZTBTOUJOREZhZzJxcmZ0a2t4bU9FelliLTM4ZEFxTjh3T1NUbVliSUczeVprZ3poWDByYTkzZkkxRG1paGxQbjdTUHpKX2VfdEVxMndn?oc=5",
+          "source": "Newsweed",
+          "published": "Mon, 30 Nov 2026 12:25:32 GMT"
+        },
+        {
+          "title": "It's time to legalize weed. We'd all get along better | Your Turn - Miami Herald",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xUmtLREN0eVN1N1dOb3FMd2VDUUk2OGNWZXVvd0FZd3JuRlhBOFk0NnZnNlpVVm9aUEFITzFiWWxxNExiQU90TWw2cURUM0luQUhEc2dVYldpVmtrUFNsYjE0d2hxOEVX?oc=5",
+          "source": "Miami Herald",
+          "published": "Mon, 30 Nov 2026 11:01:00 GMT"
         },
         {
           "title": "Nathaniel Gurien: Cannabis tsunami on the horizon - New Hampshire Union Leader",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJEWEU0RGdFWG5CUXBza21pMnJVMndYM2E5SWNlV2lPRk5SaTB4YUU3R0Z3RENldW00LXN5dTNHMTY2U244Ni10X21lc2c1bGZnZEl6WGc4U0JMNG5ScTFwZld3d09rdWM5c1cwUVNXVHRQZl84S3VoODhsdzNPb0lUNjRVWkFYQ2FjQWdNQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzA2NmMwWHc5UEpZNkJuZDVYbDlxMFZvNHZENUlhR3dJUTlubGc2QjBaQXJpOExhT3ZuWVhhMFExX1JLbzZyMDMwX1B2SE5XcDFoOGJCbTVFRWlfRDUtOUU5eHFUN09KazBKMFBXVEgxOWhYTXNhTkxoYWo1R1RwalJRTnpZNU1hT05tLVR3?oc=5",
           "source": "New Hampshire Union Leader",
-          "published": "Mon, 30 Nov 2026 05:03:15 GMT"
+          "published": "Mon, 30 Nov 2026 05:30:13 GMT"
         },
         {
           "title": "NC weighs ABC-style marijuana sales as hemp deadline looms - 828 News Now",
@@ -29,10 +71,16 @@
           "published": "Sun, 29 Nov 2026 19:06:00 GMT"
         },
         {
-          "title": "Iowa should legalize marijuana, but temper tax, jobs hopes | Opinion - The Des Moines Register",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmx4VS15TXBkNGtRQXBTNnB4Y1NUcEZ2bTFhQkhwemtPSzI0dGdYeEVlNkVVZmxIXzBQYng3WE5CcE52VUw2bDdBNEdVcHlEZTRkd2ZCUjBpZ1FFeERDZ1pZUlloZTZzXzZWWVQ4VHZGX05UR1VsVGRJS3FTOXBhRV94YWlhTkd3TWxqSlNlRXY1NFo5dndYS0ZLanYzRkluTjZCYzZkZkVqZEVxM2xEZ3Jn?oc=5",
-          "source": "The Des Moines Register",
-          "published": "Sun, 29 Nov 2026 14:37:00 GMT"
+          "title": "South Carolina leaders seek clarity on hemp and medical marijuana ahead of uncertain December - Post and Courier",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHdvZENlZDVFclFLV1RDNEZHak84NmNVUnpUd01XalVxSzhhOERONld4WFNERTVkSGczSEdWZ3VmeUU5YUJ5OVY4Yng5WU5zeUtwMUM2dkpUWVd5QzRTVDUtTG94dzY2UW9rSTNRSFlZQ3VCeTU5S2dhenRoM2F4VkE4UmdYdVQxWkJJZGI5WlQyQ0pYS1NpWTREU09XdHpWY1RXQU95U2k2dnJXRHV0OTYwZElKQVJJM1lfcWl2VC1nbVE4aXZYdmtYWlQwdXRZVVJsUA?oc=5",
+          "source": "Post and Courier",
+          "published": "Sun, 29 Nov 2026 10:00:00 GMT"
+        },
+        {
+          "title": "Kentucky hemp business braces for looming THC product ban as lawmakers debate industry limits - WHAS11",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdUtYMG1FNExsUjhmSXZXbXp5U3UycHFIYnR0ZjZCOVhmc2lKX0ZRTV8tVkJiajZnVXk4X2tDTkpsVTNjdzJOQm1GZjRtenpYNEJuSlc4M1hTSGl3a2RIT1BVWVFtLXdRemVIZk1TdXZtTmRFRjQ0Tnl6YnVmMEZJX3pMSU5WTHdETzRQZi1la3kzOVlvVnRkQVY3elUzbmNPaV9XQ2hNeWV3YTFTY0luSjl1c0VydVREVkFSUmZIQ2hhcmdWUTUzbGNfeTdsY1V5ZlczbDBOSjZvaDl4dlA1eS1HWFdsYW9VM0JyM2dvTjBuZ0JHenRweHNzd0FDbFFFeGxlb3FrREJySFha?oc=5",
+          "source": "WHAS11",
+          "published": "Sun, 29 Nov 2026 04:43:00 GMT"
         },
         {
           "title": "Higher Love KC struggles to get un-stuck from current cannabis purgatory - Kansas City Pitch",
@@ -51,12 +99,6 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkRfZTV0X1BqWU41Q2dvXzVVWXRacjZQX2NpeW9OWnVBQ0h1YUZZTDROYVlOcEstRUtFZWFFeHhaa0NnMl9FM0tqb0tqZTYyQ2hVcWZ6cjZNdktnODZDSGk0d0xtcWZOUnd2c3pBU1JrXzNYanM2aXFxME1kSENXb3g5R1FLM2Vxb3lIcjd6dXJkajZRa0ZCa2Rn?oc=5",
           "source": "Pittsburgh Post-Gazette",
           "published": "Sat, 28 Nov 2026 09:00:00 GMT"
-        },
-        {
-          "title": "How an impending federal ban on intoxicating hemp could impact some Salidans - The Mountain Mail",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNekd5cFNXbEl5eWJHX0NYVzV3NXJBQlZXWUpiLXNaNDR5cy1MQ3lrYUMxV281Qnp2QXVQRThQaHpoWFA0Q0NPb1BMNmVKbFBILS1WY0ZqNjhiUVN3dEpoUlBWeDlZRGNsVnBPbUZ6bGpRWGl4MWZvOXFrS0NQVG5iUnpQUVRib1dUQWlFNnA1NlRzMHRHX2hWdnZFY3BHUXZiQXRNOVJzeU5tTVVRV3pGZWNKQzFIVW1jQ0YzQjYyeEFkZmo2NWJGbHdLc1htNG1WQzY1Tko0eFlVMUxMVmNxVHBaUnFaU0NZc3RaOF9UYw?oc=5",
-          "source": "The Mountain Mail",
-          "published": "Fri, 27 Nov 2026 22:30:00 GMT"
         },
         {
           "title": "US Grown ‘Cali’ Cannabis Keeps Turning Up In Europe - Newsweek",
@@ -83,12 +125,6 @@
           "published": "Fri, 27 Nov 2026 15:15:54 GMT"
         },
         {
-          "title": "United States: Court Halts DEA Action to Prevent a Shortage of Medical Cannabis - Newsweed",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUkwQ3Q3TTA0d1JHMzFWUHAybnU4UkZuZ21qT1JmamVER1FBYnlFeWctZHdFSnBZMnlxSll6WnQ3SHE4bkZYT2s2Vzh1MElmb01tUWx5WXkzUkxrMy1kSnl3b1hvNXhPRTE3S3dMamJKZzZjeWNyR0ZxQmljR21hb1pCNl9ySEdsaEdvNlR0ZU14RXIwbEJnVnItY0pORTl2?oc=5",
-          "source": "Newsweed",
-          "published": "Fri, 27 Nov 2026 14:31:04 GMT"
-        },
-        {
           "title": "Where America’s $30 Billion in Marijuana Tax Revenue Goes: A State-by-State Breakdown - The Marijuana Herald",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qVkU5ZFQxbkZsR3BLekdkZTNPaExqOHpJRW5JVFZYdE5DVTRpaWYzSVdrWnZ6SVd5elZyMUpoUjZJVm9kUGt6ZjVkTW9iYnM5TDZXMXNLWEs3V25VMzNEUmRRSzF0QnhJUnZSZFZzSHNVUjA0V2d2aw?oc=5",
           "source": "The Marijuana Herald",
@@ -107,12 +143,6 @@
           "published": "Fri, 27 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Why Is Marijuana Illegal in the U.S.? - Britannica",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iNWp5SEtvUmxLTW1DRVF0M1pGS1J0RElYdkxjR2UxYjhBVVJZOXNBbklVeG1XbVVRWEE1U3pfanBRd0o4Ykg0ZmFjMUtjMlNydk9IZ2hkREhDS0J6eWdUMGZLSzgxZTlqenVtcUZaRUVyY3lGYVE?oc=5",
-          "source": "Britannica",
-          "published": "Fri, 27 Nov 2026 08:00:00 GMT"
-        },
-        {
           "title": "Federal hemp ban looms as Budd pushes to preserve Dec. 11 deadline - Carolina Journal",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW9VeUw2MEs2QTBNU2EtcjhhWGZsVVdTUW1rYWpXT09uQTFRQ0dqWW5iU0dVT2lQMUdYZEtHTlJrRUR6UkpDbHdxbjVQNDU2czFvSTFHdWJGZlFEWmd5MXVkUXk2VEtMdjZkQ3Z0TzhoNUVBOXZLWV9Fd2d1bmlhQnJlWWZwTHhjcTZfbUgwQS1BRHd1M01Fa28zTGI5cmM?oc=5",
           "source": "Carolina Journal",
@@ -123,41 +153,11 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUDJjdEdEZDNndlZfRWdwT1hnenk2RVBxbjBGbzdfSUgwMjBpSnl3ODc1Vy1fMG1UUk9KWTY3RVRxVDAxaWV2REYxNHFvaHNocmtvcVF2OHFiOWJtTUZUcks1TVdXMzNsa3pVRG9RRWJMWEtYbFNmSEM4S3kxYU9vUEU2Qzk1ZlNKcmc?oc=5",
           "source": "The Boston Globe",
           "published": "Fri, 27 Nov 2026 04:00:00 GMT"
-        },
-        {
-          "title": "Here’s why Utah patients could see shortages of medical cannabis under Trump order — and why judges hit pause - The Salt Lake Tribune",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDFQaVU3SkNxRk1kNTBTM3FSYmJyMGZIcDlmMV95YVVPR2lxbnJJUDB6Ym9jU25VQ2diZTZoWFFyNTZDdTlzTWVLV2UtQTBGWVVzc0N5Y0szVVRJWGxMTXpjZE1OYkpEdUoxcS1NcHpwN1RCczhHaGxsMU9JM2lPSg?oc=5",
-          "source": "The Salt Lake Tribune",
-          "published": "Thu, 26 Nov 2026 13:01:15 GMT"
-        },
-        {
-          "title": "North Carolina: Moving Toward State-Regulated Cannabis Legalization - Newsweed",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS1NSRG13eEhSQzdCSi1ubWkwUnNTdmUyYWhVS3NMQ2piNjZOdjl3alcwY2t3X1lqaWUzVFQ0aTFGYUMwT0piVnl3TzgzNEtSbW5kLURaTlNzS1ZUUGpfSmh5T2xPUkJ6cVI2WmxfU1EzbFJlcnVRV3Z2VmkzYnlqcDlYaTE5cXVzdU9qZg?oc=5",
-          "source": "Newsweed",
-          "published": "Thu, 26 Nov 2026 12:08:30 GMT"
-        },
-        {
-          "title": "With weeks until federal law changes, here’s what you need to know about hemp-based THC - Indiana Capital Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3RFREd2VDhEdEJOQ1FSY1JSVHBHMld4ZFlPMkRvSjM3dWhNeW5oNFVGOC1jUGo1ZFQ1eXcxRkpyX1Z5Rk4wb2FhVUxVYUNRZWZqTzc1N0U2LXdacXFJUnpndHREcFhoZW1feXVoV05NMHg0c2JTSVdzaHE1MGlFMnA0MHpDVlNoWkRxeTFuT0cxaDdpcUN6a1c5VUVHMGl4UHVKWkQxYWNITDlCVThlWTRlaW9uNTZ2YjhaQUM1bktnV0lnTm9pSTkxUXBuUQ?oc=5",
-          "source": "Indiana Capital Chronicle",
-          "published": "Thu, 26 Nov 2026 10:05:37 GMT"
-        },
-        {
-          "title": "North Carolina hemp businesses brace for federal changes that could remove THC drinks from stores - WBTV",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVzZISmMxendaRWc5WlRnNmlnSE9jYkk0RUxHWWVFbUpwcjczZ1F4ZjJHN1lrdDN3c05ib2dVZ0VyRmJhRFh3TlNWR0ROWHJ4RkthUkE2R3RYanF3cE8xMHRvdk9oMktrU2lSdHI4UUs2UjdEOC1udjdNc2ttYmFWTndNQWVnTWFxM1FrdnZNN3VaMUItOThacVBEUWU0R0V1NHVXcnFwTWltLXNXcG9Ycm1ZT3c3MXdFODdjdlFn0gHSAUFVX3lxTE5mOVJhc3FBV1RJb1hrQ3RwclB2M1NzMExEY2RBOVpwVk1jNGl5S3ZxOHh0c2oyREZtNFJHUkxWQ3dhTE9fazdZeW04ZjNJQklhb0M2dVZMYUdFVkJoTnRvc2VSRVBXcGlMd0Mwc2IzamJtTWlMRG50ckI4bW5obTNUWGdnUFQxTE51UW40aUVWOWdYd1lqUXRjLTZQcjR2T051Zm1RZ2I4Q1otV3RKc1BTUExqc19lZG9OMjk2TGRXRUEtSW9WWG5uTlZsOEtTQmxfdw?oc=5",
-          "source": "WBTV",
-          "published": "Thu, 26 Nov 2026 05:10:00 GMT"
-        },
-        {
-          "title": "Indiana MMJ push gains bipartisan support ahead of 2027 - MJBizDaily",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSmtoOXg5cnNEYVJSb1hSY3JuaVlSNHVkdVFYVVlVTGJCeWE1c0U4UGUzNGlQdUNQdzlBSmVkZThneEoyNGdLZFVXc3pYVWthN2hOenU1dzZ3MjAxVFlMekZjYnhZTzFhSXdKZmd4LXJqeUgzZnNDSTNNTjJ6ekxMclFNYkI4U3VuN1RyZnZ0bw?oc=5",
-          "source": "MJBizDaily",
-          "published": "Thu, 26 Nov 2026 01:57:58 GMT"
         }
       ]
     },
     "psychedelics": {
-      "updatedAt": "2026-11-30T08:26:45.608Z",
+      "updatedAt": "2026-11-30T22:33:53.280Z",
       "articles": [
         {
           "title": "As FDA Trials of Psychedelics Accelerate, Experts Wave Red Flags - The Washington Stand",
