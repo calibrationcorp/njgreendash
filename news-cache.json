@@ -1,32 +1,38 @@
 {
-  "updatedAt": "2026-12-04T09:40:39.976Z",
+  "updatedAt": "2026-12-04T20:50:02.000Z",
   "topics": {
     "cannabis": {
-      "updatedAt": "2026-12-04T09:40:39.976Z",
+      "updatedAt": "2026-12-04T20:50:02.000Z",
       "articles": [
         {
-          "title": "IND Hemp & The Fight at Capitol Hill - Cannabis Now",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SdTRiSF82cnA1Wlp1aG5IclhuYUZfRldSQTJudXplUzNlQWRNWk1TQTVLY0JoM1l0TnZaWFpsbWdyeFpKZkZpOGRRWXB3dDVDT3R2b3AyQ0RNVkVVVmVFcERRc3liZXpNcnJB?oc=5",
-          "source": "Cannabis Now",
-          "published": "Fri, 04 Dec 2026 07:28:48 GMT"
+          "title": "Indiana GOP Senator Announces Plan To Legalize Medical Marijuana Sales At Pharmacies - Marijuana Moment",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObzJYV1duZzRfZ01uc29IeHNXNThfSnJzTmp3Vlg0eVpweUhwZzlmT1RaZFctOWkyQWxTMHJyMjBNTWdUWnN1ZldSZmQxQkpMcHB3SFNzcjVaSk44cEtjeDl3WEVpcVQ1NllSOVZrU2EyZ2ZieWFlRDVNOEtLYTgxQ2JndkJDQXItZENZT2Foem5DMDd2d2FHX3ZuNUN6REt2Rk5XbXRFMUE3X1FBQUFxazJ6U25ZUFEz?oc=5",
+          "source": "Marijuana Moment",
+          "published": "Fri, 04 Dec 2026 18:09:50 GMT"
         },
         {
-          "title": "Federal Restrictions Threaten U.S. Hemp Industry and 350000 Jobs - cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lNUdnVnBPTlNsVENjN211VUhaNVJ0NXRWZlgzRnV4NFJVcDFYZ1hld05rclBISDRPZE4xRmltSUhOUG5sVmRSb3l2MVNKY0tyUS1qRG1ZZ0R4czh2YjUxYTl3Tk83TmNKRnJxNg?oc=5",
-          "source": "cwibc.co.id",
-          "published": "Thu, 03 Dec 2026 22:30:00 GMT"
+          "title": "Michigan Bills Would Allow Bars, Restaurants and Liquor Stores to Sell THC-Infused Beverages - The Marijuana Herald",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa1BtU1dfMXZta09ad01FaVFjTS1IZGxpSmtzQVNTMXhoZXgxbWt1bVFfNzB3a0tBNm9lVXR4Tm1hZF93TUxubFJrZ2FZbmlDbmxVUnN6ZzhUUlFrNTJ6UUwxQkVuLXRMeGx2MjdweTRCaUJGN0hrRjFybHNHQjBHRU9RUHczSzl0bFRjZXZrYUU0YWp5OWtJSDVTeElrQUVPUUU5YXVCaE4zMlB1RlAyZ0hMREZ3MTVoa3RjX3Q0SUltUDJtUnc3T09wcw?oc=5",
+          "source": "The Marijuana Herald",
+          "published": "Fri, 04 Dec 2026 17:03:42 GMT"
+        },
+        {
+          "title": "Canada Legalized Weed Eight Years Ago. Turns Out That Was the Easy Part. - High Times Magazine",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5maVBvZWtrZXctb3JBTWhSQ0tEdkg3NEhMbWRKUmVOZWxRYkx3Q25wWUZDWEhSczF6NUFqaGJ3TW43YjNscWVKUzZXR3AtNUFBYUZ3M0IyeWxKUTZ5cmh5ODNOeVJaSHplYmhHVGZjRS02X3F5Wjl3?oc=5",
+          "source": "High Times Magazine",
+          "published": "Fri, 04 Dec 2026 14:09:00 GMT"
+        },
+        {
+          "title": "Bipartisan Senators Revise Hemp Bill With New Regulations As Federal Ban Deadline Looms - Marijuana Moment",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVpxT0dOSTJWdlRSaVItalJPT1g1Y0VjbUk1VWMwMDBXcVU3bnRCQ1dfcHpjOURqbTdhenRsRks2Z3pXS1lNMmZNYk5oZmZ4cnRkblNXc1FrdDBHYURZSi1ucjZ5dXBybFBfUHNHTFpHOXpESTV0ZFE1X0dBd1dCeFl1YUdzYmliby1xQVhZUThNZ3pjLVNuUGpOOXNiRUxjMTFvZEd6ZU0zcHJtOTlLWXpCcGMyYjZGUVluNA?oc=5",
+          "source": "Marijuana Moment",
+          "published": "Fri, 04 Dec 2026 14:04:50 GMT"
         },
         {
           "title": "Your THC gummies and drinks are days from a federal ban - USA Today",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTUhYaTdPMU80TGRVQnpIR2xvSHZNNTNQbHlyZks5eldyaDVhQkNnUXRwWl8wMVJmRkZ4NUUzMER1Z20tUjhSUFZVSlI3dGhQSk9qSEN3TDZndmpmY252aXpaTzU3RnNzVUpQNUg2SkQ3M3YwRnlqRWtqcmN1NllKa1c2cGdMeVhvLTZqS3cxTlBEMEE0WGhRRGFkOEdMd3FzY21EY3ZR?oc=5",
           "source": "USA Today",
-          "published": "Thu, 03 Dec 2026 19:56:00 GMT"
-        },
-        {
-          "title": "Banning Hemp Products Will Create An 'Unsafe Black Market,' Convenience Store Industry Says - Marijuana Moment",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY0MyVnNXd0dqMFEtYTJyMk91YnNhQUFleHp5LS1YYllfSmxvYjdNUHIxY05RU1laWWdUcU1tcXZjR1cteklFY2RISkMwZ1JUbmpNZzNFdGY4c2tTbWdpSXUtaGduRmxiUEpPMU40QUVDWVhZRmRlaGV4Z241bWJXV1RMTDVxVjhIbERhYlBXNzNnOTNMVFhNRlpuSWM5c2ZsQzBPTkx5TTd4S0UyajZ1Q1RHa1UyMk1YZXRkdEFB?oc=5",
-          "source": "Marijuana Moment",
-          "published": "Thu, 03 Dec 2026 17:29:35 GMT"
+          "published": "Fri, 04 Dec 2026 13:04:00 GMT"
         },
         {
           "title": "THC Ban Takes Effect In Days: What It Means for Americans - Newsweek",
@@ -35,22 +41,10 @@
           "published": "Thu, 03 Dec 2026 17:19:00 GMT"
         },
         {
-          "title": "New Minnesota laws starting Jan. 1: HOA Bill of Rights, new marijuana products and more - FOX 9 Minneapolis-St. Paul",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOckdGQXFDZGxwMUtuXzZNSnBGWGZIcjBQV3E2MHNoRjJNQ0JTbTlYWEdUVURIM0ZOVXpsS2FEZmhSc1ZaS3ZOY3dUVjhrcUdSWWRlR2xpeDZJQ0tGeFNCa2pKTlBDeVIwNFoxQlBiS3NtMDBlcnNLSUlOQk9GeVBZS21UVkR2cmZjdG5YN2Rpd3JzcWthLS1vekxJWTN3eE5NeDZfckRhOFpXektZd1YzQWVaWklDUE4yRUkw?oc=5",
-          "source": "FOX 9 Minneapolis-St. Paul",
-          "published": "Thu, 03 Dec 2026 16:47:51 GMT"
-        },
-        {
           "title": "SC businesses brace for federal law banning most THC hemp products - South Carolina Daily Gazette",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFRrT0c0YWgyYXhTVDV1MWlwdEtXOG94b1dHUzl1MzNiSEswSFp2akxIODJXRWZZalNFT2JNNVVNdGVuNFdHcnViTFpIYXhFOUtzSTUyY0ZKanFReHFWdF9TZHNRS0NxNDNEWjlXdmR6SHppVmd4andoUV84WDVRVTZBU0FuNWFpdkdDYzZVZ0M4bEJHMHN6UWlWVGI3UWZ2bTItSTZ2WjI?oc=5",
           "source": "South Carolina Daily Gazette",
           "published": "Thu, 03 Dec 2026 16:38:55 GMT"
-        },
-        {
-          "title": "Police Group Raises Concerns About Enforcing New Federal Ban On Hemp THC Products - Marijuana Moment",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUxuZTM5V1ZEUDRxNmY1SjY0Q2FWQ0QwWF83ZHhrenNFUHM5Ukg5dTE2VWdnVEp1Q3pFd0FTcUV5M2xKQ2doTjAwRmlhS2lQRldJUlRuQTdyQ1RVMXdkaVMxZ3BJT1paSGVpSDJEblpsbmRvWmo0Y25raUFqMzJpOFE1WTJUWU1BSTVUUXpDTVdjd21IUno4LWNCSVE5dUxSY0k5R0o0Mk9kY2RvdHpjbkx0ZkE?oc=5",
-          "source": "Marijuana Moment",
-          "published": "Thu, 03 Dec 2026 15:29:35 GMT"
         },
         {
           "title": "Q&A: Hemp Regulations, Cannabis Rescheduling and the Future of THC Drinks with Whitt Steineker - Beverage Information Group",
@@ -71,34 +65,10 @@
           "published": "Thu, 03 Dec 2026 12:49:32 GMT"
         },
         {
-          "title": "Court overturns DEA rule on synthetic cannabinoid HHC (Newsletter: December 3, 2026) - Marijuana Moment",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUF9HSkRubmVkQWozcTJEd0xLUlJCSWpnTWZOLXJEMjhVQTVGTTZGVlIwTEZfWnh6WlZQdHlrQXNydy1NWkNlYkwza2JzWHBMSGdUajNyNEZIVkdXQkY2ajVKZkRydklPWTI5eDR6VEZucUozN3dVdGk0U1BRbzRFYzJVZXhab0dRNkdtc014U1haSE00ZU9jZ3V1UXFnV2lFRFlZdHNaVE13MWZiNWw5MUprYw?oc=5",
-          "source": "Marijuana Moment",
-          "published": "Thu, 03 Dec 2026 12:49:32 GMT"
-        },
-        {
-          "title": "4th Circuit Court Rules HHC Meets Hemp Definition Under 2018 Farm Bill, Vacates DEA Rule - Cannabis Business Times",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc2RDU21WN0NnajhUQ0JTcjFQMzljUGJWaE5NaW9lcnNlazNDS3h3TmZMTncyQmVSVHJ4U1V1VEtqZm83b2pzZERxZkI4eUsyVkhySDBiOFJza1oyeExrTWhsM18zbGw2aWEwRFREVmpLNHdlczltMlpLWUl6bG1ndVJrcTh2RHh6VFI2WU9aelRnZnVFbzcwLUNuMFZUYU9xaFhBWU4xSGp6OGRzRkxTN242UjdUeGstR3pBYU5LN2xpOHl1OHowYUdZMU5sdWNHN3Jqd2ZiaFByb2RE?oc=5",
-          "source": "Cannabis Business Times",
-          "published": "Thu, 03 Dec 2026 12:39:41 GMT"
-        },
-        {
           "title": "What happens to Texas hemp products when federal rules change Dec. 11? - Austin American-Statesman",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVljdFEzcWxGcHhPSW5XTmpyb3dsWFFaRFp4WmE5WVVMaDY3aFc3RUFjeTVOdlctWmJPWEV2MldXdWFYQURkQkJmZ3VocEM1UkVYR3NDSnVzOVB0YTRsMTRGZlVRMWxwZ2tROGw4RHg1TFFma0JJRTBoSTgybmhsZkptTjBhV05pRlRtUzFZWGlmY3ZCRjhhSzA0alpNdUxDTnc?oc=5",
           "source": "Austin American-Statesman",
           "published": "Thu, 03 Dec 2026 11:56:41 GMT"
-        },
-        {
-          "title": "Congress Faces Dec. 11 Deadline on Hemp THC Restrictions - Demokratis.co.id",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91d0dGRXFjUzRPNHNra2pMUEFGcDU1dERhX0ZqZUhRSkQ5MFd3OUxXcVdVZ1JvQ2YwaXF0aE9zTWZ3QzYzTXR3TExpRFNzMlR3YmpyQUhDVWFGQXo0MEYxNGhVR1RMNVVGS3dUZ3p2QU5rV21FdEE?oc=5",
-          "source": "Demokratis.co.id",
-          "published": "Thu, 03 Dec 2026 11:55:17 GMT"
-        },
-        {
-          "title": "Congress Weighs Hemp THC Rules Before December 11 Deadline - Peradaban.id",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Kc1IyWGJYWDA1UTFYVHhuZ3ZvazVqS3RFaF9tYS1iVGJoNFRHc2puLVY0QlNGTF9PZVRwTmdRbnAybFdUMzVzMmZXcGlldmpIRGZXT21oUFpqTEdYeHhDVG5VWQ?oc=5",
-          "source": "Peradaban.id",
-          "published": "Thu, 03 Dec 2026 11:51:45 GMT"
         },
         {
           "title": "Federal THC Ban Clashes With State Laws and Hemp Retailers - cwibc.co.id",
@@ -107,28 +77,10 @@
           "published": "Thu, 03 Dec 2026 11:43:45 GMT"
         },
         {
-          "title": "Federal THC Limits Threaten Hemp Businesses Across North Carolina - SuaraGarut.ID",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdjkzOTNjRVF0WTlTeUlUVXMtR2kzel9RR3hicmtfaGt3clNJVDJQcWRBVXlQSXFLNy1sZzBIdEN6MjRMY0Z0Wk9sUzVDQ09NRVI0bDhZWGtXVXk4Ukt2ajFiWHNlUkJuS1Vn?oc=5",
-          "source": "SuaraGarut.ID",
-          "published": "Thu, 03 Dec 2026 11:34:25 GMT"
-        },
-        {
           "title": "Pennsylvania Senators to Introduce Bipartisan Marijuana Legalization Bill in 2027, Republican Sponsor Confirms - The Marijuana Herald",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUUhmQ3NnckRvdWUyTVlGRTRqNGpLUHpEbkt2QzhRWUNvYWRmUmx0ZThvWWRhZlgxWHF4dW50b1hzdDhPb0NtS2VUYkVPS3lSbDFuZlRUaEhxcWwtSlNjakh5LTNaUzA4TU5Jbkkwd0VmVHJvdHlIY0FuYVJYOGc3TlVoaWJzSlQ5NGdlMXo4S2s1S2J6REpVVDRNaGhZaWpETDJnMTk0V1dVb19xZW1kRlBrZ296ZzQyazYtYnBHZWctcjg0OUNRT3FlSlQxNlJ2ajd6YnNoSGlYOE9sUnVRMWF5VQ?oc=5",
           "source": "The Marijuana Herald",
           "published": "Thu, 03 Dec 2026 05:54:15 GMT"
-        },
-        {
-          "title": "THC ban: Where will hemp gummies and beverages be legal? - NewsNation",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTnRSaWt3cm1PYm9haEVuejNVano1c2VYNEtOcU9kSnpHZjNfeklyRXZ1QVhsc3FNSElJVkR1VmNMdTdJdEE3ZFNnX1p2ejR5b25Bd0RNVUpWbGMxalB0R1JnRVZWMzNldFZYeDR3aXhON2dVVWROYnMtZ0ZJRzRrNEFENnJMdTRmX3fSAY8BQVVfeXFMUHRjc0EwSV9ZTUcxeXp6V1JqVXdCQTUyRFhxX1NxSU05TU1XblhoNUZ5U0lBUlBDcFM4RU5vc2w2VURuNFEtU2lienhsWTJNemN6SFdzek9scWxRWFR1ZGpfa29EV1hHQjdKYjh1UWVyczZDRDUzaTJ3TzlsNjhScG16Ym1fVjZ3S2p5Y1NfRlU?oc=5",
-          "source": "NewsNation",
-          "published": "Thu, 03 Dec 2026 00:17:55 GMT"
-        },
-        {
-          "title": "Massachusetts Sets Green Wednesday Marijuana Sales Record With $8.06 Million in Recreational Purchases - The Marijuana Herald",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcDl1NFJIWEc0MEJEWkhJODhXS29rM3NxbFNwTERKZDd6Yk1NWjlvejVFUGp2cUFTdHY4aHZxS1k1akdlTXluQm81em1rVFhQLUJRVmZZdU5FeG9Xb1J3amFHeTIxWFVqUlFZMVluekxGRzM3VDBYcEFvVnVxN2o3R3hqaDUwREVoTDQtazJhYTY4R0QyOVVoUUtPT0ktQ2JEdHZSSUl1bkVlVDBEaHBjeW1DaWFTd05XSEZrcXQ1OTNJWW13YkVJT1B1TVlodUFsQTJIdzNmazI?oc=5",
-          "source": "The Marijuana Herald",
-          "published": "Wed, 02 Dec 2026 21:56:02 GMT"
         },
         {
           "title": "Pennsylvania Lawmakers Push For Cannabis Reform Bills In 2027 - Forbes",
@@ -137,27 +89,75 @@
           "published": "Wed, 02 Dec 2026 20:13:55 GMT"
         },
         {
-          "title": "Pennsylvania Lawmakers Push For Cannabis Reform In 2027 - Yahoo News Singapore",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcU9mWjlWWUxZbzkwOUJaWVEyUEVETm1VQ1Rfb2ZKM3l6RDhZSHhDb0tHUU12QWxxOXgtMW54cGpabUtDd3ZPano2VmRHUU40X1BONnRFelhOMnhpWmlwVVIyeklKbjRwRE10Z1JGTVNZR2E4bzBlMEdMdWpyYmVJTFZhYUlYMWoyeDFJNw?oc=5",
-          "source": "Yahoo News Singapore",
+          "title": "Pennsylvania Lawmakers Push For Cannabis Reform In 2027 - Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSzRPLTkxaFVWOHBWTGdHQjVhUFJsMHlMYzNBSHZfejJSZHJEUDlrZnJkQjI4MXRmSmxvNWJkRHM3RHhqbWxYU2hIa1ZsT3phLWVwVnc3RmY1ZnN3cGhBYjZqMW1qWUgyWjQxQzZxazVrZEVTdkVkTFhmYlZ5T0J2T2IzRENMNG5kME1qVWJiMjBiREpJRGxINEp5TWo1d2hVZlk4dXBB?oc=5",
+          "source": "Yahoo",
           "published": "Wed, 02 Dec 2026 20:13:55 GMT"
         },
         {
-          "title": "Missouri GOP Lawmaker Files Constitutional Amendment to Eliminate Marijuana Possession and Purchase Limits, Expand Home Cultivation and Remove License Caps - The Marijuana Herald",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bmJaZEd0RE52cXBUc3BxZ2tUWjFCamNsQ3BrRzZnNWFqN0V2blRpTi1BMlNOSFpjRENldDFXUl9nNXR5d2RPNDZZQzV2TGs0M0pvalZaZi1IcEo0RnBzTUZfNEZJRTVfV2xXVlBxcE5FZG9PR3Vza1BwS3dFcHc?oc=5",
-          "source": "The Marijuana Herald",
-          "published": "Wed, 02 Dec 2026 16:17:01 GMT"
+          "title": "Bipartisan Pennsylvania Lawmakers Announce New Marijuana Bills For 2027 - Marijuana Moment",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDItWGNDX3U5ZXZadm1XMmlPVERwVzc1Wmc0dUpXTjFxamZBQ193M0ZtZGhJQVpicGdwOXRtbjJ4cU5HX3FDaFFkSnk1UTZKUWYtRzlfRVprcXNESFlleFE2NnlKX0NYZUZOWjF5dGtLc3VyWEdDaW9KVGRyRGQzNVVrUXV0eGxLRHZTNmpGbXNsY09GcU5mdUM4ZTFVbWQ2eFlhbFhvaw?oc=5",
+          "source": "Marijuana Moment",
+          "published": "Wed, 02 Dec 2026 14:24:46 GMT"
         },
         {
-          "title": "Hemp ban will ‘shut down every single’ CBD business in Alabama, store owner says - AL.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0cyTUZVeFVKV09YY2Njakc0ZTFZWU5GdGp0N2FPSG41U2N5S05wXzBKd2ZXV1FrY3dEN1BwQXd5ZGMxbnZRNWhxaFhaT1huNWtNZV82em8zS3MyczZLc25TalV2dGF2aTk3cHpqQVVDeUtqbF9MLVBGMXpQWjgxQm9UQ0xONEkwYTJ3V1p1RnBPY3hmUmw5dlE5N05xX2l1WEpSTjJqcWZ6YjRVekM0ZXQ2dULSAcgBQVVfeXFMUGY3QXA0SVJDQXQwWXNUY2VoWjVRUFRHSXVkX3haTm9qemxOTjFIWEtpenNIakFTcDdWZzNodFRuSjhud3NMSXg0REJGQXJzOE5kY0xWdWZGM0ZfZ1pQVl81UW1sUXZZSy1Zd1NRdzhuanB6QmVOLUVxb2dtTWNick1HWHRJVi1hOHl5eExKSUtldHNFSi04eUJHdFdTWmpPbldKa1JESjAyUDhNMTRDZHNXbXkzakN6TGxQVVVLRjZCTTVYdFJ6ZUs?oc=5",
-          "source": "AL.com",
-          "published": "Wed, 02 Dec 2026 15:20:00 GMT"
+          "title": "Liquor store chain in New Jersey and Delaware calls for regulation of THC beverages ahead of federal sales ban - WHYY",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFYkNNNUlFZG1ZOXRhX0JnZWhJcHQ0Z19VNTNjM2s0b1JnN2dFQUF4TW95ZkdVdmxYdnl2a2NaUERUVjVmc3NHNmgzOENNdERCQU00dnpPMzIyQ01YOVlZNQ?oc=5",
+          "source": "WHYY",
+          "published": "Wed, 02 Dec 2026 11:33:56 GMT"
+        },
+        {
+          "title": "North Carolina governor favors ABC model for cannabis legalization - NC Newsline",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1pkSEJXS19vYkNObDVqMGdfNDdyVUVPRXptajN1V3NUSjBDZ2hQa2lVcGZzLXN2UEk5bWlLb3dGT21wSkZ4bzByd29fczdYMy1odzBKWHZ0Y2wtUm93NGhNZDhqT2lWc1FUQW9nX29NQ21KTHk5cENYSDFiaU5mVHNReDRCWG16RlBsa3E3VUM3ckRNa0c4eXZCWEpVRkJLdGVN?oc=5",
+          "source": "NC Newsline",
+          "published": "Tue, 01 Dec 2026 22:33:09 GMT"
+        },
+        {
+          "title": "US Senator Still Plans to Allow States to ‘Opt Out’ of Federal Hemp Product Ban - Cannabis Business Times",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUDJGcmRZcTdsZ3VENmxZTW5uR2p6ZkYyUko5QmhxcDUtYlJxTDlrc29QamtNbHpnbEVvMTh4MllEOGJOZnBYWWJfT1RhSkljck5GYy0zUC1oa3Bscm5DUTZtQ3UtNFpIdFdJQXlDLWdIV0YzRUJXcEhEZU9QY2RzSmxqM0RTOFBXc1pEdE9SX0pvOGZ3c1Y4VEpKbldsTWpZX0tsR1NUY29JSHhOc01Cb1RpY20xbngzS190bWRQTDJDZHFpYnhUUEMzdGR3T2M?oc=5",
+          "source": "Cannabis Business Times",
+          "published": "Tue, 01 Dec 2026 22:28:33 GMT"
+        },
+        {
+          "title": "Where Chuck Schumer Stands On Marijuana As Democrats Reelect Him To Be Majority Leader - Marijuana Moment",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVnFNX1RpNE9wN3p2dkJMdXBWN3NiejM3LW5wb1JVcEphWFBYT1lRdTdTZXlBMGVKRm92dEktZnNUeldlUXlLYUVublVyNW1reXQ0YkVvNl82bDRaUm8tbmxyeENfQTdGd3RoTmhOUEVHVmt3Nzg5RC0zS2szV1JsTUlBYlRDX1dtZ09vbFZhOGl6QUxHMWdoenNNYnJWcGJrSVBrbWVWM0FOSkJrb0JyZXBHMl8yaTFMTWdn?oc=5",
+          "source": "Marijuana Moment",
+          "published": "Tue, 01 Dec 2026 16:03:28 GMT"
+        },
+        {
+          "title": "Column: Hemp laws are slouching toward South of the Border - The Daily Tar Heel",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2lwRlFhMy0wWlFGZEY3NkpfVlJDX084T2c5Ul9GeS1XZmFiejJ4cHBaNUhUeGc2cU1nUGIxVF9xazd2eHVLWHZQdWRGTUlWcW03MjR2ZmhnYkI0Slg4dVNCNWRyQWwwWFVWNkVlWG1mTkgtcEoxN0prbmxQWml0NkFJZk04QWxD?oc=5",
+          "source": "The Daily Tar Heel",
+          "published": "Tue, 01 Dec 2026 11:52:21 GMT"
+        },
+        {
+          "title": "Upstate hemp shops brace for federal THC crackdown Dec. 11 - The State",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LamZFQ2txa1RHZTgzalNOTVJMS0VValNvVXVqbk0yaXpjU04ybm1xbDhRdUJiY1YzbXRXU2tGNjJWUlh6OWRjUG5JWFN6NXVmYndXRXVEOUNCS1dYR3lFemJ5ZWlHOWlVTHlOdTVwOTdlVkc3RG16VGhBU2U?oc=5",
+          "source": "The State",
+          "published": "Tue, 01 Dec 2026 10:05:00 GMT"
+        },
+        {
+          "title": "Louisiana’s multi-million-dollar THC industry braces for potential nationwide ban - FOX 8 Local First",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMi1LeHl5cWN2SFZBT3cwM0FQWXRVbGtTdjRHNW93eWEtYmJIMzNaQ3hGeEdJbFh4Zk84Rk5CcUh6aVQxXy1FWElpN2VwSHo4bTRfanRfN0w5bkF1REljVDZkWDZJVC1ORERfNnRzTmp0UkRjVTJzMTFjQWxiTDVVblgyYlFDTGs4RW1Cbjg1QWZDUFNQOHI5a3RLWE1QQ0F0REdmempIbnpzOXFDbnd5OHd1Z9IBxwFBVV95cUxPNTZzNHFManNrNkdxVjdtVTU2MVJPeFB1dDhRN3NYZHFORm43ODdvaWlQTHZfOFFnWVEwQlJLQUhUUWozWHg1Y1ZxUlkxZWZ5czg4bDllbmstS0RlRFVySEJMZDJKVVNYUm9JX1dVZGVfd01Cekp1LXNuQnhTQWk0UkRzVVdEeGRRSkItSGFtRFhpdzloN20xbVI1WFgwLWdURFdsWmZRcW95eVFtdS1RVmQ3S2k1eFZHMWtqZTBjOGkwNkhOMXIw?oc=5",
+          "source": "FOX 8 Local First",
+          "published": "Tue, 01 Dec 2026 03:27:00 GMT"
+        },
+        {
+          "title": "DEA’s Schedule III Medical Cannabis Rules on Pause, Supply Chains Remain Intact - Cannabis Business Times",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT1FsV0lWd3JWTUh0cF84MjRxamhZR2l5MTMzWTVvajFfRjNQVUxRWVBCdGx5T0xFUVdlODBCMVhsSDRpYjgtMlJKQkJXTE9pcmZ1VXBhQldiWE5MYy1qMTFhcHkyUzI3NXp3WUZaNkRHSzNfdnNRZlFBMGtEY0kzOVhmcWhvdDNqZUFSX0dTTndjMmpHY2RJOFpXVHRmQWR1ZkVzSlhEbVNQX2NqQVg0aDk2b0ZhenZXZWRkczFtZWxFcnpsX0g1UXJGRmFQVEh0NHoyQlNScXhzTFBsWXNNdDJsQm83UQ?oc=5",
+          "source": "Cannabis Business Times",
+          "published": "Mon, 30 Nov 2026 20:23:25 GMT"
+        },
+        {
+          "title": "D.C. Memo: U.S. House approves intoxicating hemp ban delay - MinnPost",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHdyUUQwTWNhb1d2LVllTm5nOEdJbzlOZkRTNVFtdWJIdlhWME9IOUZ3QlI4UUdKQjJwRGZIaE9vZXV6ejJ1Z283MWxlelBUR3JLU0o0UkIxVmRiUG5Ea2NmVFhWVjllUGtTa1hJRnlsanFMeTRRQ0lJNG5XWWt1OEJ2VFFJbXJWNEkxUUd5ZHlITmlCVk5Z?oc=5",
+          "source": "MinnPost",
+          "published": "Mon, 30 Nov 2026 20:11:37 GMT"
         }
       ]
     },
     "psychedelics": {
-      "updatedAt": "2026-12-04T09:40:39.976Z",
+      "updatedAt": "2026-12-04T20:50:02.000Z",
       "articles": [
         {
           "title": "Astronaut Sian Proctor to Keynote Psychedelic Science 2027 - The Manila Times",
