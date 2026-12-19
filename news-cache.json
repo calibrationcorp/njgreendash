@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T17:03:07.691Z",
+  "updatedAt": "2026-12-19T21:16:46.756Z",
   "topics": {
     "cannabis": {
-      "updatedAt": "2026-12-19T17:03:07.691Z",
+      "updatedAt": "2026-12-19T21:16:46.756Z",
       "articles": [
         {
           "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I - Marijuana Moment",
@@ -53,6 +53,12 @@
           "published": "Fri, 18 Dec 2026 02:21:36 GMT"
         },
         {
+          "title": "Governor Sherrill Signs Bills on Cannabis Regulation, State Police Superintendent and Public Safety Overtime - Parsippany Focus",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS01WbXNqWnpXT1VqV0NSLWZEbExCdjFobVRNVk9kbTJMU19GOWNrRnEtTkpsOVZvNGNZQVN3WTBOWF9tVWRwbEZTVkVBYXpCN0tpUU5sdy1RbUNIMzBEU01DTHJONnNab19Ja1ZDeUx6cDlDUHhXa3V2a1F3YlBnVGdtSXh0RVZkQ2pxYU1KMkUtQXVmTE9kWm05eHo3aF9KRnRSaVk2TW5fdEFPNmc2S2J5ZWV6ck11UmtkSURvY0NXMms4TEE4eFU1NnNrR2NfVEE?oc=5",
+          "source": "Parsippany Focus",
+          "published": "Thu, 17 Dec 2026 23:59:35 GMT"
+        },
+        {
           "title": "New Hampshire Marijuana Legalization Proposal Gains Four Bipartisan Cosponsors - NewsBreak: Local News & Alerts",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQajc4ODRfVzRBbnU0OWx3SWFmUVFRRzVYSkRIOThnUGhlQ3BZVUtSQldUZEFpSHEzQk5XbGtKMWhjTmprY0dWYXdUMkRYRVV6aGczTVp5QXNsTzl1dVVnektvWnBSUFpVaDJZaHg5Qy1pNlg2OEFNQU1QSUs5c2cxeTk2Q09LQXV6cnVhamZtRVhfSms1MHM2ZlhTc01TOHNndWlUMWlzWExFVFdISW01STBQQVNlMXBTR2R5ZTZfZFNmTk5MeUxYdXFWQTB5NTNMZktFTEdFdW9JTVppa2dhdg?oc=5",
           "source": "NewsBreak: Local News & Alerts",
@@ -63,12 +69,6 @@
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbmNKUHYwNmZTQktKR0xMUnUyQW16aXBtV2lBWlYyT0phZmJXb1JKVjc4M1lvRmxZYTdpNmRXWGFLS0RHV24yOVlzUUQ1RHFLRk5la21kR19HRV9rNEdWbmhEMEpxR0VIRUVLV2o5SFE5UHBVNmZFenc4MFViVEpLeGRLY1Q4VEs2UGNoSWw1TGlySnoteGYtYlRIZWZHMHI5Y0cwUkxBS2d0MV9XXzNjMEs3S3hrZ2FfVGRBRzFjWElKTzVRRkZsTHZWWGNMR0VHM3dwUmpnaWFYQjFUTFJUV2M3cm0?oc=5",
           "source": "Newswire",
           "published": "Thu, 17 Dec 2026 17:15:00 GMT"
-        },
-        {
-          "title": "DeSantis Just Made the Best Case for Legal Weed. He Didn’t Mean To. - High Times Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HeHJCN04ySGxkVVRPOHB5R0YxSm4tWm8ya1RpbmlBcWI5djk5TmVqMUN5OFJwdU55SER1MWxqQk1hMk1ja0E0Z1hoR3dzT3Y0M0Zia0dhQk5mcHN6SGstTXRZMmVtZnlDdmo5d1JVb21kSHlWbkVCU2hR?oc=5",
-          "source": "High Times Magazine",
-          "published": "Thu, 17 Dec 2026 15:26:46 GMT"
         },
         {
           "title": "Indiana Attorney General Says He Won't Let Governor 'Sell Out Our Kids' Over Hemp Products, Leaving Door Open To Primary Challenge - Marijuana Moment",
@@ -157,7 +157,7 @@
       ]
     },
     "psychedelics": {
-      "updatedAt": "2026-12-19T17:03:07.691Z",
+      "updatedAt": "2026-12-19T21:16:46.756Z",
       "articles": [
         {
           "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached - Psychedelic Alpha",
