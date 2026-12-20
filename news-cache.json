@@ -1,9 +1,15 @@
 {
-  "updatedAt": "2026-12-20T17:21:32.177Z",
+  "updatedAt": "2026-12-20T21:36:00.149Z",
   "topics": {
     "cannabis": {
-      "updatedAt": "2026-12-20T17:21:32.177Z",
+      "updatedAt": "2026-12-20T21:36:00.149Z",
       "articles": [
+        {
+          "title": "States Resist Federal Hemp THC Ban as Businesses Face Disruption - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iamtQZDIwR2xRUlVvMUs5VEljZVlrS2lEeUp1ZGkzWW1SOGR4OWxneVV4WWZsWktoMkNpc1hXUTJIOExSZ0dSR01SdHNDamR1dDBKOHh3YTZTSDZqOXc?oc=5",
+          "source": "cwibc.co.id",
+          "published": "Sat, 19 Dec 2026 19:55:00 GMT"
+        },
         {
           "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I - Marijuana Moment",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWFdFSmUybnhOZlY4OGR4bFVDRzl5bklTVy1FNlFMMnFoYW9CUEFiQVItV1dzdGM0b3RRMUZIZlc3TWliZzhPSzU5VUhJS0xya2kxRHJQMGxtNjU0bXVJM2ZVdnZaZVJPNXQxbmRaZnRYamZ5UXZhZ2Q1RUdEcUlhVy1SeHRtWGtSSGs0MkxHUTViblVpWm5pdFR0Y2l2VjhJUUg0SndKN19hT2JGLVkyUXRBdUpLU2tnellFbFVCZ3NBNkRsQkwwbERmejBGZ3k0dU1FNG14RHdVNWZUYmJUaDB5YkdjRmM?oc=5",
@@ -113,9 +119,9 @@
           "published": "Thu, 17 Dec 2026 02:41:14 GMT"
         },
         {
-          "title": "Hochul signs law targeting illicit cannabis in New York’s legal marijuana market - Spectrum News NY1",
+          "title": "Hochul signs law targeting illicit cannabis in New York’s legal marijuana market - Spectrum News",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPak5JR1JzZkV2NEtsLTdzUExhaDFnSWllaWlsUXBxTG04bV9yOTRaQXEwTUpsS21HVGt1aDF1N1Ytbkgza1k0UUN5WTU0aWpnZ1NrUm9WOVNmTlZONWpnZExOdE9tTl9MTGMzR1pJaUVHMzNRTGxkTWN0RnJuNG13QjJNckJ2UWxtdWJVT1NmMGJ1SEJRTG1Ga3dheXRJZTBrZTV2WkRQY3d1cGpKejl4b0RuZU8xOS0xcVBHTldwd1JoclhzV3hnN29wajM4TzRaZFpUeURtbng?oc=5",
-          "source": "Spectrum News NY1",
+          "source": "Spectrum News",
           "published": "Thu, 17 Dec 2026 00:19:00 GMT"
         },
         {
@@ -143,12 +149,6 @@
           "published": "Wed, 16 Dec 2026 14:23:47 GMT"
         },
         {
-          "title": "Anti-Cannabis Congressman Says Adults Who Want THC Should Buy 'Highly Regulated' Marijuana Instead Of Hemp - Marijuana Moment",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0laaHFjYjFiY0VVSUhnS2pZREZpWktraG1fdUc0MXk4VlpGQ0lzTVdMZnNSNXVvc2RqM0hCNlhZX3hmbUs4dGlaSXNWVjhVUVJLNFBTQ2hlVVF6cGJ6LWd2UTNhVmRkWmRqalg2d0NoSFROWnNDYW5MVU9nV0k4S0hSZnV1TXBvTEpJanZVQV93NHZoSWFYM3EtVGtuVXVNM3M3bTdIcldabV9Ebjd6NXl3b1Y3V3QzQ0c4ZUlUdXFEdXR0dXVCTWJGeHIwT05NU1dj?oc=5",
-          "source": "Marijuana Moment",
-          "published": "Wed, 16 Dec 2026 13:32:32 GMT"
-        },
-        {
           "title": "North Carolina Governor Says State Can't Keep 'Putting Our Heads In The Sand' On Marijuana As Council Finalizes Legalization Plan - Marijuana Moment",
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdG5sRWM4ZlpnVndlS2tlY0VvU0Z5OWhPMkthR19IMTl6enBiVXdoSEpWdHhIMnlFeUVTY0kzTE5ES0sxVDY2bnVlUmFnaVREU0poTnVrME56UWFtWjJkeW1keWJKd3lCTklUdHotWTRKQzdkYlJySnpJNWppS0lwekhubVZ2VFctNGRoRVZWYzE4bTQ5V3RWQlp4cWxJaTJ4aGtCbGRJRVdBZE9FN3pNVG5aME1fbVkwMkF0UEtIVllOWnN3aGVYbllQaEN1NTk4M05ORU9qdlFZOTNRdmdYTFVMUWhVVGtBSkdsOExwVmU?oc=5",
           "source": "Marijuana Moment",
@@ -157,7 +157,7 @@
       ]
     },
     "psychedelics": {
-      "updatedAt": "2026-12-20T17:21:32.177Z",
+      "updatedAt": "2026-12-20T21:36:00.149Z",
       "articles": [
         {
           "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments - The Guardian",
