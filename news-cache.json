@@ -1,14 +1,20 @@
 {
-  "updatedAt": "2026-12-26T01:10:36.907Z",
+  "updatedAt": "2026-12-26T09:57:12.690Z",
   "topics": {
     "cannabis": {
-      "updatedAt": "2026-12-26T01:10:36.907Z",
+      "updatedAt": "2026-12-26T09:57:12.690Z",
       "articles": [
         {
           "title": "Tax Windfall For Cannabis Firms Hangs In The Balance As Federal Judge Deals Blow To Marijuana Rescheduling Push - Foreign Policy Journal",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLVpvUUd2LXBRTFAzOERjQ3JCc3BkVjNQQU9YRnJqc0NjcHdBQnFfYjA2ZldrZDhWbDh4RGQ4ajFNRVBiLUttazBMRGktMmNhOVc0WER4ZU9qRkgwUGZKRFRmb01XR185TWtYWHMxM2ptb1J6b3NHbFR5OGdtd3RvZzhfVS1McGRvM2VOTmVXU2ZDdEJFUENpUENzMlJkV1NiLWxPaEdTYURoOU1YMmFBam9lT2RxRVBjMjgtR1JNdG1GYWFfLUlRQ2tkMDUyOVJJT0lfT2xCdnA4TE9PU3ByaFN2MC11cDJoV1VkaG9TbE9ZQQ?oc=5",
           "source": "Foreign Policy Journal",
           "published": "Fri, 25 Dec 2026 23:56:00 GMT"
+        },
+        {
+          "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished. - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3phSHZxbnR2VmQ5MzQ2bHJ6WUM4WDl1dFRSZ0ZDNmltZG1hT1RpV05hZGlxTFZEV05KSDR5c19oMkIzckc2ZndCOTg3cm43TjdNdnkxM0x5dzJWM1N3eVBoZHNRZHo3M21DVnNkbFEwd0FXQ2JCUGcxUmtkbUxiTW92NmZPQnNXV201SWs2cnVNb0hNSzl5UzF5c241UGFBei1aV1dTY2F5NFlJaXc?oc=5",
+          "source": "WSJ",
+          "published": "Fri, 25 Dec 2026 20:00:00 GMT"
         },
         {
           "title": "Farm Bill Signed Hemp Rules: Best Essential Guide to Section 10005 - Respect My Region",
@@ -59,12 +65,6 @@
           "published": "Thu, 24 Dec 2026 16:32:35 GMT"
         },
         {
-          "title": "MO marijuana license winners were paid $10K to apply, filings show - Springfield News-Leader",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGs5b2ozbjV6TWZvQ25DMUVpdW0tYkdQWUtDd3lPMUdyNUFnNTEzN0pJNm1fdlNBazhrZi1mUnh5Mld2czNpQmhjMjJ6dzNzazVRN2VRUGdkemlGd3pMeWYta1hyZTJRV2dQUlgzRVV3aFJUdXNvMVkyYlJrQnpNd3hBMmhQZkcxY3pMT1RrcnBzMlByVnZZcHlxQVZGOVY5cFNtQnRDTHhRU0Y1djBZV1FpWHB4dzJSM2FPYk5pY1JQSWZTeXNXVlIwRldDYkZK?oc=5",
-          "source": "Springfield News-Leader",
-          "published": "Thu, 24 Dec 2026 09:50:00 GMT"
-        },
-        {
           "title": "NC Senate Democratic leader wants marijuana legalization on the ballot - CBS17.com",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYk9CWGlRU251NWNwM1FhLTRrMnlCWXN4TEswcDVIREMyTnBUbVhuc01rdmh0QnlaLWR1NXpCTG03QWw0R3RWUWZQT2tYeWwxMlBBNU5NcXFHb210TkliSFdxRTlkZkNUNGxXN2NoaDU2cGF3X2Q0dFNUT1dHSi15cHNMeFVQRUJHUDM2ZV85ZnNYeGFXN2tUS09Bekl3WFJ2QWhLRHlPRUcyVW4zYjN3NExhd9IBuAFBVV95cUxPR1BaNkgzODdFR1plRmV3aFJ3RVJfbUFxTFdEZEU5MkYwYjNPUGM0cUR6VHczbVFFaVM1NXpoa0tCbjdFMlBRVWFiVG5Ja0QyVUtpR3pKek5US2JSYzd3dFN2TTlnbl9BTWp2NGxtV21vNGUtc2g0enFTWlctZHB3SWhpSEw2MnNNT2pKU3dqdkNVTjNBU0Znb1Y2cEE2M0thZW9OVEVrZW5DUlBUb0xXVm9zWVh5RERK?oc=5",
           "source": "CBS17.com",
@@ -95,6 +95,12 @@
           "published": "Wed, 23 Dec 2026 20:24:27 GMT"
         },
         {
+          "title": "Minnesota Awards $10.8 Million to 56 Organizations to Help Communities Harmed by Marijuana Prohibition - NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNVRtb1R6RF8zRzkxdFRiUmFKbjNSVUloYmVScFBtMFZfdGt3WVFWUmRrWG9UdmdVN0JOMU5ZbDVIM3V3Q21TOXpxUlh5NXQ1TVRkcDNhSHgwRU5PNFd2TWR0MXgwVGFOWk5TSHZVU2YwdEVZWXRXaXR6U3RuZW8wd2QwcV9oR29GRWVuYnhJbW1aLUtMMk1GR0NTTW5lSGo3YWVTdWptcTljblYxQnhTb1QtYlVjSE5UQ1F4a0U2MTFyLXlDVkYzZll5TS1ORGNQYXh6MlI2aGpvWlMwS2c2akNKVHlYYUhUcUhDQXRKZUxwcW82d0xScDg2Wi1PWmM?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "Wed, 23 Dec 2026 19:10:35 GMT"
+        },
+        {
           "title": "Map Shows States That Could Legalize Weed Next Year - Newsweek",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XLU1oM1lCU2ZMUDYzeUhMWjdjVUdGZTVKQXVXNXdPNEY5NVVwNXVEV3FVMjE3by1oYjlHZGlaLTdnNG5oZkNPNWNWOVIxRkNZSVB0UkNULV9XbVpLRlpMMWVqN19nM29CZW8tTFRsV1VwbTMyQS0tdXVYUVVFZE0?oc=5",
           "source": "Newsweek",
@@ -111,12 +117,6 @@
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTUNxWGN3RC0zT1pPdG5ING1zU0JmZWpzR2J6ZWZqNDVMTEtLaFNzSC1ZdXl5RU1QZ3BlZFc5dXU1OU9HQl92REZVY1NqVXNjTWlSSklYZU1HWkZwSG55djMzV3dfQ1c0NlFQaFdSXy1nNUVrY2dsMmdsYzVTSDVwZDhLUVhoSlVEUVVaREFBcWVBTG1oQ04zT0kyTjZXLWlXcW03NW1JYlhaTGFqTnRyT2pIUTNhMEhpVzVBTTdaX01kc284bjBBTXhZaw?oc=5",
           "source": "Marijuana Moment",
           "published": "Wed, 23 Dec 2026 16:17:26 GMT"
-        },
-        {
-          "title": "President Trump Expected to Sign Farm Bill Today Easing Federal Hemp Testing and Licensing Requirements - NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzNGR0ozMTFWTnllZ244c2pJcWJNYVZubmo1cFVKcWpoOHFKaF9qdTNRTkI0a1VBRGdmT09LNDlvVEo5b184M3RIUlBUdXVJbUxLTmFxejZDZG5MM3Z5UWdudDc1MU1neDFmaE8zYW85Sm5qMVFTUFNnUU5Sem4tUzd5ck11eXdScHJ3NU9hVUtyY3VZazF0Rks4TGRPQ244ZmVhWmFCMkpsa1huUzJQWW54TnVaMzJSUHdxd3U0RHpZVl9raWd2ZG5SMWVXZGtXeUpQV3ZCcEt2dFJoX3ZlX18zZ05JcmstV2hTTE9tV3VkR0hiczBDR19HNDlkYW1VaGc?oc=5",
-          "source": "NewsBreak: Local News & Alerts",
-          "published": "Wed, 23 Dec 2026 16:15:21 GMT"
         },
         {
           "title": "Georgia Defies Federal Hemp Ban After Making 12,247 Marijuana Arrests - stupidDOPE",
@@ -157,13 +157,19 @@
       ]
     },
     "psychedelics": {
-      "updatedAt": "2026-12-26T01:10:36.907Z",
+      "updatedAt": "2026-12-26T09:57:12.690Z",
       "articles": [
         {
           "title": "DEA May Restrict Psychedelic Rescheduling to FDA Approved Drugs - BeritaJejaring.co.id",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50ZGFvR2Qta2J3TFBHOFBwMmxldUVRM0lmcjRHX1hhck5VNklLWFFpUW00OVRDWmhZcGVOUVUxa3NmNXpNUFdzcXRRaC14clpydGRDbmE0bkJiSUtSb1cyOGtaTlpCTC1RT3Bpanhac2gtdEdkOWM4R2gxTktEZw?oc=5",
           "source": "BeritaJejaring.co.id",
           "published": "Thu, 24 Dec 2026 16:27:36 GMT"
+        },
+        {
+          "title": "US FDA to review psilocybin for depression treatment by July 4 — UPI - UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVVzMUtHSnJMNnpTZm5rY2FBN25tYTFZT2Fjclk1bGtEMkNYdEdkRGRzMFpCek10M2tjV29Pa2FtV0dOVGk3NThDS2tpYy1xUVQ3dGxZdDBTSlRQenZkYnp3cHhBOWtaUWx3aF94bUxrMUxxaldzSXphZE85aTNiMkJ6YXJEazJpT3V5ZzBiQk5EMUVmMVpKcnZRVVd6cXpxOTNPTEVJNmFoYlY2WmZRVTdhRmxING8?oc=5",
+          "source": "UA.NEWS",
+          "published": "Thu, 24 Dec 2026 00:14:49 GMT"
         },
         {
           "title": "Two years after rejecting MDMA, FDA grants priority review to Compass’ psilocybin treatment for depression - Drug Discovery & Development",
