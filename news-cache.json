@@ -1,9 +1,15 @@
 {
-  "updatedAt": "2026-12-28T01:04:40.858Z",
+  "updatedAt": "2026-12-28T11:28:29.690Z",
   "topics": {
     "cannabis": {
-      "updatedAt": "2026-12-28T01:04:40.858Z",
+      "updatedAt": "2026-12-28T11:28:29.690Z",
       "articles": [
+        {
+          "title": "Canna-business: What to watch for as Virginia’s recreational pot market is set to launch in 2027 - Richmond BizSense",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWx6bUNTaG4waXZ6MUp5TktGT3ZTcHpXYjNRblBvUC0wU0RRLVdaLVcxbUs0YUNzSUV6XzcyLTVxYlZ3MjdYcGhqdUo0WGVjS2pkZmtVUWNXYllfOFlzOTROMHNHQ21oZ3hRS2EzaHZHeFpsM3VYQnhSUENIaUhidjRSSEx3bjREc3VzUUhaRFhsT1lDUXcxenh1SWdXZThOb3pTNXlEbkxCTTR2WkYwT3JxaktEVWlHd0JpNTk5WG1iNENaMGxVMWhlbkhFOUFx?oc=5",
+          "source": "Richmond BizSense",
+          "published": "Mon, 28 Dec 2026 07:01:04 GMT"
+        },
         {
           "title": "Indiana, federal hemp laws cause confusion for local businesses - Chicago Tribune",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS1BSV0xHeHJ0STJBZXh1c3ZKbzBnTG1KNkpoZ0VsZG52OTRpMmR1WVVDSWN6eVhXZjFhdEM4dzVpZ2djUWpGcW1XS29VYktYYVFkbzdHQ3NBdTlIb3B6Q0piMjdGdmR3RzNEdjBiTnUtNXNFSVVPVkppWlpYTVVndjl0SGtpU04zYWx3LQ?oc=5",
@@ -35,22 +41,28 @@
           "published": "Sat, 26 Dec 2026 18:56:26 GMT"
         },
         {
+          "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wd082ZWV5TFBwSFdMV09hUE1RS0pQaVZNc0pZRDdIaUJmSGswSXJQZHFUVXRjTkxrTUJrZW1SSWg0WFhUanJBZ0NhVk5zSGN0ZlVkTUI4SzJOV3JQZTFsSktJemtkMC1uMk9TRXVBUnJVRlVN?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "Sat, 26 Dec 2026 17:53:13 GMT"
+        },
+        {
           "title": "10 Cannabis Court Cases to Watch in 2027, From Marijuana Rescheduling and Gun Rights to the Federal Hemp Ban - The Marijuana Herald",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDI5SFhKNzNtU0FydHJVbXh2T3RuaXFkNmZxUllHR2ZfZnFSTWZSM3h4bEl4Tjd2QVp5TkVZZE5fWUMweEdiN1NINlViR1FiVDJTMGZjSnNjUkI3UDNHNk5KbzVHTDlKYV8tSGxnX0pYMWpqYTlpTjU5ZW5YVDZ4TE9sczNZblpWLWVuLVo5elVTdUo1LTBYYTR5M1lmS1NfdU1lbHRBMXg0Y2dxeDhrY19SQ2xNOUx0SUJXZnYzQThmQ0NpM0tldHltcHk1aVFTbVpaRTNaOV9XeV9vTWtQeg?oc=5",
           "source": "The Marijuana Herald",
           "published": "Sat, 26 Dec 2026 17:44:47 GMT"
         },
         {
+          "title": "Majority of Virginia Counties and Cities Now Preparing for Recreational Marijuana Sales Ahead of July 1 Launch - The Marijuana Herald",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaUpOdkxsSjVYWTEzS21uQ1FnbjFWSGV0dWdGVk1EWlh2U3BfX3kwSWdDTHhLNWFQcXpFYzRQM3NreHpjSnBtVkhxc29xdlJSOWZwaVBuc1AySEdKbkR6cDRoNVg1a0ZZbHRSMGRFREpiTVRHRnBMaFFVd1N5R2hLbXdGYTF5WFBVeU1TQnJGVmZvZ1pBS2RId3ViX2lkcXkxcXptZ2VvZy1iYkpIbnFNM2dBZHl5S2laeWVYYTZSb0xORUg0Sjg0WnV3NEltM0JtWXdoU1oxWTEtYTY0QWROSDcyaEQ?oc=5",
+          "source": "The Marijuana Herald",
+          "published": "Sat, 26 Dec 2026 16:38:09 GMT"
+        },
+        {
           "title": "Merry Christmas, Big Marijuana Companies - America Is Not Your ATM! - Newswire",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3VLdTg4aTR4eWFDbWJKVUx5ckcyYklsNXFJRUw5OFpScjk5TzAwSDgwNHYyNHpURUpycDZFQjJlMzZtVVh0VlUzMllDT0FoNVdTM0luMFo5amlhbDVGTHluNF9QaE1lcV81MjVHUldUYTB6cDlsODFGWl9FeFRyclBLektUY2xsTUExNUJKS1ZKS1FZWWYyRG1Da0ZjZU5Tb3U2eFZhVTVLSTdSMWF6U0xwNDBvdnY4bXNneHJTR3h2emdHa1FYSUZKOEtZZmhpWHBGSw?oc=5",
           "source": "Newswire",
           "published": "Sat, 26 Dec 2026 14:25:00 GMT"
-        },
-        {
-          "title": "Texas cannabis businesses face another round of THC restrictions - Marshall News Messenger",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUFzRjA4Tm1rUUdPNmRWSE1la2hGYm5rVFZWSGc5RmtwNE84TzlsY2xjY0JMTW5WMHRwd04yZWdFdFVkUGYxbWdvNklUc1VmTTlOZnNRSXV1UWZzY2VBRFNwZzg2Mm1waUp1Q2RLeHVlWGk5a0FDc3F5dXZ1bVp4MGtXcUlVYklzT1g0aTQ0aXVJcWktZVVUUXpzRFB4V3VkY25VUFNRdFlzbkUxSFQ0?oc=5",
-          "source": "Marshall News Messenger",
-          "published": "Sat, 26 Dec 2026 11:46:27 GMT"
         },
         {
           "title": "Can You Bring a THC Vape or Dab Pen on a Plane? 2027 TSA and State Laws - Herb.co",
@@ -63,6 +75,12 @@
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLVpvUUd2LXBRTFAzOERjQ3JCc3BkVjNQQU9YRnJqc0NjcHdBQnFfYjA2ZldrZDhWbDh4RGQ4ajFNRVBiLUttazBMRGktMmNhOVc0WER4ZU9qRkgwUGZKRFRmb01XR185TWtYWHMxM2ptb1J6b3NHbFR5OGdtd3RvZzhfVS1McGRvM2VOTmVXU2ZDdEJFUENpUENzMlJkV1NiLWxPaEdTYURoOU1YMmFBam9lT2RxRVBjMjgtR1JNdG1GYWFfLUlRQ2tkMDUyOVJJT0lfT2xCdnA4TE9PU3ByaFN2MC11cDJoV1VkaG9TbE9ZQQ?oc=5",
           "source": "Foreign Policy Journal",
           "published": "Fri, 25 Dec 2026 23:56:00 GMT"
+        },
+        {
+          "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished. - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3phSHZxbnR2VmQ5MzQ2bHJ6WUM4WDl1dFRSZ0ZDNmltZG1hT1RpV05hZGlxTFZEV05KSDR5c19oMkIzckc2ZndCOTg3cm43TjdNdnkxM0x5dzJWM1N3eVBoZHNRZHo3M21DVnNkbFEwd0FXQ2JCUGcxUmtkbUxiTW92NmZPQnNXV201SWs2cnVNb0hNSzl5UzF5c241UGFBei1aV1dTY2F5NFlJaXc?oc=5",
+          "source": "WSJ",
+          "published": "Fri, 25 Dec 2026 20:00:00 GMT"
         },
         {
           "title": "Farm Bill Signed Hemp Rules: Best Essential Guide to Section 10005 - Respect My Region",
@@ -107,9 +125,15 @@
           "published": "Thu, 24 Dec 2026 16:32:35 GMT"
         },
         {
-          "title": "NC Senate Democratic leader wants marijuana legalization on the ballot - CBS17.com",
+          "title": "NC Senate Democratic leader wants marijuana legalization on the ballot - AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZzN0UGFSNU9pTnktUFRScGRPWUQ1MnBZSTJZMnJhajZ1dk9qX2NKWk9iUUQxZVd5Z1BoS2ZpVjVqVE42TWRqR2M2dWpGOS1GMXFOU2N4TE51Q3R3RVdNQVBBRUpoRXJqTVp0NFItWHREdzROSzZSNWxzLVVkYnFGeDdTZUdmUQ?oc=5",
+          "source": "AOL.co.uk",
+          "published": "Thu, 24 Dec 2026 03:31:00 GMT"
+        },
+        {
+          "title": "NC Senate Democratic leader wants marijuana legalization on the ballot - CBS 17",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYk9CWGlRU251NWNwM1FhLTRrMnlCWXN4TEswcDVIREMyTnBUbVhuc01rdmh0QnlaLWR1NXpCTG03QWw0R3RWUWZQT2tYeWwxMlBBNU5NcXFHb210TkliSFdxRTlkZkNUNGxXN2NoaDU2cGF3X2Q0dFNUT1dHSi15cHNMeFVQRUJHUDM2ZV85ZnNYeGFXN2tUS09Bekl3WFJ2QWhLRHlPRUcyVW4zYjN3NExhd9IBuAFBVV95cUxPR1BaNkgzODdFR1plRmV3aFJ3RVJfbUFxTFdEZEU5MkYwYjNPUGM0cUR6VHczbVFFaVM1NXpoa0tCbjdFMlBRVWFiVG5Ja0QyVUtpR3pKek5US2JSYzd3dFN2TTlnbl9BTWp2NGxtV21vNGUtc2g0enFTWlctZHB3SWhpSEw2MnNNT2pKU3dqdkNVTjNBU0Znb1Y2cEE2M0thZW9OVEVrZW5DUlBUb0xXVm9zWVh5RERK?oc=5",
-          "source": "CBS17.com",
+          "source": "CBS 17",
           "published": "Thu, 24 Dec 2026 02:52:55 GMT"
         },
         {
@@ -125,39 +149,15 @@
           "published": "Wed, 23 Dec 2026 22:03:09 GMT"
         },
         {
-          "title": "Confusion Reigns As Some US States Try To Protect Hemp Following Federal Ban - Eurasia Review",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYWl5Y0owandvV3Z1T0ZxQldBQWprRkxtZDdxNExjNTZ2dXJtd25CeDlMMk1LeHd4cDUwdjBTUXBueHpfZkhVdWM0LVRJYnpFdHd6cVBSOVZhYmNZME1DeHBaZEsxZHhsSU9TdC1ZRDlFRnRiWGEzbllMU3JCbkdNdm5CNTV3d2JxTkxia0kzbnpwbktZVDFQTnZMcEtOYlFJWm1GaDdjSERmeDk4Q2ItcUNjbmtqWGM?oc=5",
-          "source": "Eurasia Review",
-          "published": "Wed, 23 Dec 2026 21:37:22 GMT"
-        },
-        {
           "title": "Map Shows States That Could Legalize Weed Next Year - Newsweek",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XLU1oM1lCU2ZMUDYzeUhMWjdjVUdGZTVKQXVXNXdPNEY5NVVwNXVEV3FVMjE3by1oYjlHZGlaLTdnNG5oZkNPNWNWOVIxRkNZSVB0UkNULV9XbVpLRlpMMWVqN19nM29CZW8tTFRsV1VwbTMyQS0tdXVYUVVFZE0?oc=5",
           "source": "Newsweek",
           "published": "Wed, 23 Dec 2026 17:43:00 GMT"
-        },
-        {
-          "title": "At Least 20 States Are Maintaining Their Own Hemp Laws Despite Federal THC Ban - The Marijuana Herald",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTnEzYVRzU25PZTgxSjl2bzF4YWZJRVJEN2xkSzc1RnFNTEZ3el8yVFpibGpOMzdwREZFczA3aEFSZ2cwNG5pTmZXZW1OSWJBdnFacHZtU3lqU3JYY1JMdm40cWJGSEFvc2pwb0ozYkVsY0ZTZmxKWFhqTF8xWGNfdXBIS2JnTW00V0RmQTFSU1ZZMVVzNVdoNDUyOWI5TmpseGNLOTJBeUd1d1ZiWWhtZENXTHhyaWplWUE?oc=5",
-          "source": "The Marijuana Herald",
-          "published": "Wed, 23 Dec 2026 16:44:37 GMT"
-        },
-        {
-          "title": "Cannabis Can't Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed) - Marijuana Moment",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTUNxWGN3RC0zT1pPdG5ING1zU0JmZWpzR2J6ZWZqNDVMTEtLaFNzSC1ZdXl5RU1QZ3BlZFc5dXU1OU9HQl92REZVY1NqVXNjTWlSSklYZU1HWkZwSG55djMzV3dfQ1c0NlFQaFdSXy1nNUVrY2dsMmdsYzVTSDVwZDhLUVhoSlVEUVVaREFBcWVBTG1oQ04zT0kyTjZXLWlXcW03NW1JYlhaTGFqTnRyT2pIUTNhMEhpVzVBTTdaX01kc284bjBBTXhZaw?oc=5",
-          "source": "Marijuana Moment",
-          "published": "Wed, 23 Dec 2026 16:17:26 GMT"
-        },
-        {
-          "title": "Georgia Defies Federal Hemp Ban After Making 12,247 Marijuana Arrests - stupidDOPE",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNczI1YkN0WXV4NkZ2WGpmQVRsNzdXZlZfUm5jN0VMeVV1WjNJUlNQSElMSHZkRTkxTHhkUlJ4U3JpZ3VncVg5SWdPRVhhdUE2US0xcE1FdWdDa2FjNHA4Y2FHM3V3S1JWNW5nUGxtNnpzSUNSSDZQZ0ZiTXhxcWMzdWdR?oc=5",
-          "source": "stupidDOPE",
-          "published": "Wed, 23 Dec 2026 15:29:09 GMT"
         }
       ]
     },
     "psychedelics": {
-      "updatedAt": "2026-12-28T01:04:40.858Z",
+      "updatedAt": "2026-12-28T11:28:29.690Z",
       "articles": [
         {
           "title": "DEA May Restrict Psychedelic Rescheduling to FDA Approved Drugs - BeritaJejaring.co.id",
