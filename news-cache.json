@@ -1,9 +1,21 @@
 {
-  "updatedAt": "2026-12-27T19:45:52.014Z",
+  "updatedAt": "2026-12-28T01:04:40.858Z",
   "topics": {
     "cannabis": {
-      "updatedAt": "2026-12-27T19:45:52.014Z",
+      "updatedAt": "2026-12-28T01:04:40.858Z",
       "articles": [
+        {
+          "title": "Indiana, federal hemp laws cause confusion for local businesses - Chicago Tribune",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS1BSV0xHeHJ0STJBZXh1c3ZKbzBnTG1KNkpoZ0VsZG52OTRpMmR1WVVDSWN6eVhXZjFhdEM4dzVpZ2djUWpGcW1XS29VYktYYVFkbzdHQ3NBdTlIb3B6Q0piMjdGdmR3RzNEdjBiTnUtNXNFSVVPVkppWlpYTVVndjl0SGtpU04zYWx3LQ?oc=5",
+          "source": "Chicago Tribune",
+          "published": "Sun, 27 Dec 2026 21:37:23 GMT"
+        },
+        {
+          "title": "Washington and Oregon Will Require Certain Healthcare Facilities to Allow Medical Marijuana Use Starting January 1 - NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPa0R4TWZqXy1nVWpla0tkZkJCcFBKRmVnOU9Md09tWm9QOWl1bkNJcVRidmd0bDBxS2lud0pBcGtDR1JDbk5LYW1zVTl1eThqM3V6Q2JIXzEySzdHenBOZkZNNGQtV1VYSWdRbGJpdGlxQnYzeEU3ZXpGdXFySjdGVWlKZWFlZDhXSC1uZi00aUNVdE1wN29TNzl6NkZQSlZ0RW5sckQxZHN1US1KdUdlNWlBTWVIWTF5SkYzOWJHVENpcVVuNjVvZElkNlQyeVhWeG8yRGlIN3BoY3Q4ZnByWjI0TlJqSUltWS1mWHZyRFNQdHBIZzlscXR3QTNwN1ZDYVRYM3kzcGtkZnctZVlweA?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "published": "Sun, 27 Dec 2026 17:08:42 GMT"
+        },
         {
           "title": "South Korea Advances Legislation to Allow Domestic Cultivation and Production of Medical Marijuana - The Marijuana Herald",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaVJNdUZkZXlGNldRSWl6QUdNUXVTbVNmbVIxaGwxU0QtRGZNam00NWxkcVZBWF82azZIZGlxVDdqU0NfbWVjbkVySUpCUUROOW53YTlIQWd4ZGZtODVsOVlhNlhfM25BZkFDU1NEekxrcmM4bnY4WFBNRFpBdWNBaFhoUUdsc0ljV1RESy1nZ3VLSHJFQUpCTjRTUUNOMGJGS2Z1MUlmR2lHXzRuSGhSNnJrbHhXakYzNTMzQnRKVk5tVDFNaUFUYndQTjJ0NEg2c0pxdw?oc=5",
@@ -29,12 +41,6 @@
           "published": "Sat, 26 Dec 2026 17:44:47 GMT"
         },
         {
-          "title": "Majority of Virginia Counties and Cities Now Preparing for Recreational Marijuana Sales Ahead of July 1 Launch - The Marijuana Herald",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaUpOdkxsSjVYWTEzS21uQ1FnbjFWSGV0dWdGVk1EWlh2U3BfX3kwSWdDTHhLNWFQcXpFYzRQM3NreHpjSnBtVkhxc29xdlJSOWZwaVBuc1AySEdKbkR6cDRoNVg1a0ZZbHRSMGRFREpiTVRHRnBMaFFVd1N5R2hLbXdGYTF5WFBVeU1TQnJGVmZvZ1pBS2RId3ViX2lkcXkxcXptZ2VvZy1iYkpIbnFNM2dBZHl5S2laeWVYYTZSb0xORUg0Sjg0WnV3NEltM0JtWXdoU1oxWTEtYTY0QWROSDcyaEQ?oc=5",
-          "source": "The Marijuana Herald",
-          "published": "Sat, 26 Dec 2026 16:38:09 GMT"
-        },
-        {
           "title": "Merry Christmas, Big Marijuana Companies - America Is Not Your ATM! - Newswire",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3VLdTg4aTR4eWFDbWJKVUx5ckcyYklsNXFJRUw5OFpScjk5TzAwSDgwNHYyNHpURUpycDZFQjJlMzZtVVh0VlUzMllDT0FoNVdTM0luMFo5amlhbDVGTHluNF9QaE1lcV81MjVHUldUYTB6cDlsODFGWl9FeFRyclBLektUY2xsTUExNUJKS1ZKS1FZWWYyRG1Da0ZjZU5Tb3U2eFZhVTVLSTdSMWF6U0xwNDBvdnY4bXNneHJTR3h2emdHa1FYSUZKOEtZZmhpWHBGSw?oc=5",
           "source": "Newswire",
@@ -57,12 +63,6 @@
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLVpvUUd2LXBRTFAzOERjQ3JCc3BkVjNQQU9YRnJqc0NjcHdBQnFfYjA2ZldrZDhWbDh4RGQ4ajFNRVBiLUttazBMRGktMmNhOVc0WER4ZU9qRkgwUGZKRFRmb01XR185TWtYWHMxM2ptb1J6b3NHbFR5OGdtd3RvZzhfVS1McGRvM2VOTmVXU2ZDdEJFUENpUENzMlJkV1NiLWxPaEdTYURoOU1YMmFBam9lT2RxRVBjMjgtR1JNdG1GYWFfLUlRQ2tkMDUyOVJJT0lfT2xCdnA4TE9PU3ByaFN2MC11cDJoV1VkaG9TbE9ZQQ?oc=5",
           "source": "Foreign Policy Journal",
           "published": "Fri, 25 Dec 2026 23:56:00 GMT"
-        },
-        {
-          "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished. - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3phSHZxbnR2VmQ5MzQ2bHJ6WUM4WDl1dFRSZ0ZDNmltZG1hT1RpV05hZGlxTFZEV05KSDR5c19oMkIzckc2ZndCOTg3cm43TjdNdnkxM0x5dzJWM1N3eVBoZHNRZHo3M21DVnNkbFEwd0FXQ2JCUGcxUmtkbUxiTW92NmZPQnNXV201SWs2cnVNb0hNSzl5UzF5c241UGFBei1aV1dTY2F5NFlJaXc?oc=5",
-          "source": "WSJ",
-          "published": "Fri, 25 Dec 2026 20:00:00 GMT"
         },
         {
           "title": "Farm Bill Signed Hemp Rules: Best Essential Guide to Section 10005 - Respect My Region",
@@ -157,7 +157,7 @@
       ]
     },
     "psychedelics": {
-      "updatedAt": "2026-12-27T19:45:52.014Z",
+      "updatedAt": "2026-12-28T01:04:40.858Z",
       "articles": [
         {
           "title": "DEA May Restrict Psychedelic Rescheduling to FDA Approved Drugs - BeritaJejaring.co.id",
@@ -170,6 +170,12 @@
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WR1p0QldKaWFVel9hS0MweUkzaklpYmJmQmRkZjdzYzRsVFZoSGpmY3Vwa19MZDJfVmlvVDhwM1gwelcxNlpoQ1FPcmZ4YWVzRkVjVkZaUXI3aVUzVzBvVTRpZGozX1lpOTk4VTFjQU81aDliTEpVNA?oc=5",
           "source": "Oregon Public Broadcasting - OPB",
           "published": "Thu, 24 Dec 2026 16:02:52 GMT"
+        },
+        {
+          "title": "DEA May Restrict Psychedelic Approval to Specific Medicines - www.suaralandak.co.id",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sbHQzOGdETDd5TmtxVTZhaW5mM2MxQTctQml2ZXNLdHNmSFNLS1JpN0hGZW1kSVp0aVY5ZHVHRmhwaVNRbjFUekRtLTdBS0FmWUZGREdEMDZMM0dnSl80b05TamM4MllrcnlYVjBwVERfamRUMXk5aE81NUdmT3M?oc=5",
+          "source": "www.suaralandak.co.id",
+          "published": "Thu, 24 Dec 2026 10:03:36 GMT"
         },
         {
           "title": "Psilocybin drug for depression faces July FDA decision - NewsBreak: Local News & Alerts",
@@ -190,16 +196,16 @@
           "published": "Wed, 23 Dec 2026 20:54:59 GMT"
         },
         {
+          "title": "FDA Psychedelic Approvals Put DEA Drug Rules in Focus - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OV2FpUUZPOS1fdFkyT2d0bVNFX3JDbXZDWDBEd2h6bGlSdGF5c2NCUXFoUTZoMm9YWlRlYm1ISGhlMk1hc25uR3Jmamp3TVhKMHhvc2l6X3JDVmpPUWNEemNqNzBtdw?oc=5",
+          "source": "cwibc.co.id",
+          "published": "Wed, 23 Dec 2026 14:47:07 GMT"
+        },
+        {
           "title": "FDA Psychedelic Approvals Put DEA Drug Rules Under Pressure - Limapagi",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PWWhhaVBpTUYxMmxlYlB3TWtScjlHdGFITEp2dGRsNFBHcFJBNkJHZXlOMkRxYUt5RUJCbDlkanIwNmxnVzBURmR2S0o3VzRfdzZNWklNeXUtTXNjOHRGVV9hUVF0NDNvQ0E?oc=5",
           "source": "Limapagi",
           "published": "Wed, 23 Dec 2026 14:47:06 GMT"
-        },
-        {
-          "title": "Review Finds Psychedelic Therapy Implementation Research Remains Mostly Descriptive - Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaU5qM3RVQVA5UmNJMEUxWnRqSmdaTEl3a2lRSG1rLVk5NWU5V1VtSnJibHFLakhieFEzN0dqRDVoSlVMMjR1MzUtUU5Hd1drMTZmandLb3BwbmVlUEl1aDJ5ajRsbGd1cmlSSFJTQUFQS0VxaGtqVWhxeTVJdldIczl3elNhd0lrWlR4QXBDOW00NjJuUDhSYjNQR0tJZk50b1BIclFEQXhuTkNR?oc=5",
-          "source": "Bioengineer.org",
-          "published": "Wed, 23 Dec 2026 08:54:21 GMT"
         },
         {
           "title": "Psychedelics in brain health and disease: molecular mechanisms to clinical promises - Nature",
